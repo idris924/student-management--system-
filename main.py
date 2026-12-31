@@ -35,6 +35,7 @@ for student in students:
     print("Name:", student["name"])
     print("Total:", student["total"])
     print("Average:", student["average"])
+    print ("Grade:",  student["grade"])
     print("----------------------")
 
 print("Total students registered:", len(students))
